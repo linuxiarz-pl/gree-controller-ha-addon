@@ -1,0 +1,28 @@
+configuration:
+  gree_interface:
+    name: Interfejs sieci GREE
+    description: Nazwa interfejsu lub lokalny adres IPv4. Puste pole oznacza automatyczny wybór trasy.
+  discovery_broadcast:
+    name: Broadcast discovery
+    description: Adres broadcast, np. 192.168.50.255:7000. Dla VLAN użyj broadcastu konkretnej podsieci.
+  simulate:
+    name: Tryb symulacji
+    description: Uruchomienie bez fizycznych urządzeń GREE.
+  auto_seed:
+    name: Dane testowe symulatora
+    description: Dodaj przykładowe urządzenie, gdy baza jest pusta.
+  poll_interval_seconds:
+    name: Interwał odpytywania
+    description: Odpytywanie urządzeń w sekundach.
+  zone_interval_seconds:
+    name: Interwał stref
+    description: Interwał sterowania termostatem w sekundach.
+  discovery_timeout_ms:
+    name: Timeout discovery
+    description: Timeout wykrywania UDP w milisekundach.
+  app_token:
+    name: Token aplikacji
+    description: Opcjonalna ochrona bezpośredniego dostępu do Web UI/API poza ingressem Home Assistanta.
+  log_level:
+    name: Poziom logowania
+    description: Szczegółowość logów kontrolera.
