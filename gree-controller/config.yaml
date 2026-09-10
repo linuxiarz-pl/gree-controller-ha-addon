@@ -2,6 +2,7 @@ name: "GREE Controller"
 version: "0.13.9"
 slug: "gree_controller"
 description: "Local GREE HVAC controller with Web UI and Home Assistant integration"
+url: "https://git.linuxiarz.pl/gru/gree-controller-ha-addon/"
 arch:
   - amd64
   - aarch64
