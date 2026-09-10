@@ -8,4 +8,6 @@ For VLAN deployments, configure VLAN interfaces on the Home Assistant OS host. T
 
 Full documentation: [DOCS.md](./DOCS.md).
 
+The same Git repository also contains the optional `custom_components/gree_controller` integration. It is distributed with the repository but is not installed automatically with the add-on.
+
 Repository: https://git.linuxiarz.pl/gru/gree-controller-ha-addon/

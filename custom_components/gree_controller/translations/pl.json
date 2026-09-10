@@ -1,0 +1,22 @@
+{
+  "title": "GREE Controller",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Połącz z GREE Controller",
+        "description": "Połącz Home Assistant z niezależnym kontrolerem Rust. Polecenia urządzeń będą przechodziły przez kontroler zamiast wbudowanej integracji GREE.",
+        "data": {
+          "url": "Adres URL kontrolera",
+          "token": "Token API"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie można połączyć się z GREE Controller",
+      "invalid_auth": "Nieprawidłowy token API kontrolera"
+    },
+    "abort": {
+      "already_configured": "GREE Controller jest już skonfigurowany"
+    }
+  }
+}
