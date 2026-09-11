@@ -1,0 +1,1 @@
+Local GREE HVAC controller for Home Assistant with thermostat zones, schedules, automations, climate groups and native HA entities.
