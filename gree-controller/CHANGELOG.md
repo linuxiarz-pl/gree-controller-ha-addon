@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.10
+
+- Accepts multi-state non-zero values for optional GREE feature flags without dropping an otherwise valid status frame.
+- Preserves unit-specific active `Quiet` encodings (`1`, `2` or `3`) and reuses them when Quiet is enabled; legacy units still default to `Quiet=1`.
+- Prevents units reporting `Quiet=2` from being marked offline because of parser validation.
+
 ## 0.13.9
 
 - Home Assistant add-on with `amd64` + `aarch64` multi-arch OCI image.
