@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.14.1
+
+- Adds split and multisplit installation groups in the Devices section, including assignment of indoor units to a shared outdoor installation.
+- Adds installation-level energy sources so a multisplit can use one cumulative GREE Cloud meter or one Home Assistant energy entity instead of reporting duplicated per-unit consumption.
+- Shows on each grouped device that its energy is provided by the assigned split/multisplit installation and identifies the configured shared source.
+- Adds an optional shared outdoor-temperature source for an installation, allowing all member units to use the outdoor temperature reported by one selected unit.
+- Adds installation groups to configuration export/import, bootstrap/API data and persistence, with validation that prevents duplicate membership and invalid energy/outdoor source references.
+- Keeps installation configuration consistent when devices are removed, including removing empty groups and resetting a deleted GREE Cloud energy source safely.
+- Adds multi-select energy charts so several devices and/or installations can be displayed together.
+- Adds energy period comparison against the previous day, previous equivalent period or previous year.
+- Fixes daily energy chart labels so daily aggregation is rendered as calendar dates instead of timestamps such as `02:00`.
+- Unifies GREE Cloud validation/error alerts with the alert style used for device errors and removes redundant styling paths.
+- Hides empty GREE Cloud status fields such as disabled/disconnected, `0 / 0` and `Unavailable`; status details are shown only when useful data or an actionable error exists.
+- Preserves and updates the Polish/English translations used by the new installation, energy and Cloud UI, including the simplified Cloud details label (`Details` / `Szczegóły`).
+- Fixes repeated `GREE Cloud MQTT message does not match a registered device` warnings after deleting all Cloud devices by ignoring in-flight stale MQTT frames when no devices are registered and closing the now-unused MQTT session after the last device is unregistered.
+- Adds regression coverage ensuring stale MQTT payloads are ignored only when no Cloud devices remain, while unknown-device payloads still fail when registered devices exist.
+
 ## 0.14.0
 
 - Adds GREE Cloud as a first-class provider while preserving the existing LAN/UDP transport.
