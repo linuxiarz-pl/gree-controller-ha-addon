@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.14.2
+
+- Adds separate vertical and horizontal swing controls for local units in Manual Control, respecting per-device capabilities.
+- Adds vertical and horizontal swing controls to thermostat zone cards without switching the zone into manual device ownership.
+- Adds optional `swing_vertical` and `swing_horizontal` actions to legacy direct-device automations.
+- Extends Visual Flow so both `device_action` and `zone_thermostat` can control vertical/horizontal swing, and device-state selectors use readable swing labels.
+- Prevents swing-enabled thermostat Flows from being reduced to native schedules, preserving the auxiliary swing action at runtime.
+- Exposes vertical and horizontal swing on Home Assistant zone thermostat climate entities when supported by the assigned unit.
+
 ## 0.14.1
 
 - Adds split and multisplit installation groups in the Devices section, including assignment of indoor units to a shared outdoor installation.
