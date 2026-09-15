@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.14.4
+
+- Removes the obsolete Home Assistant connection-test/default entity; HA connection testing uses only the configured URL and token.
+- `outdoor_entity_id` / `HA_OUTDOOR_ENTITY_ID` is the global Home Assistant outdoor-temperature sensor.
+- Adds optional per-zone `ha_outdoor_entity_id`; when empty, the zone uses the global outdoor sensor, and when set it overrides the outdoor source only for that zone.
+- Keeps Home Assistant room temperature sensors per zone via `ha_entity_id`.
+- Global and per-zone outdoor sensors are available in aliases, metrics/history and Home Assistant entity suggestions used by Visual Flow.
+
+## 0.14.3
+
+- Home Assistant connection test now validates the configured server and token without requiring any entity.
+
 ## 0.14.2
 
 - Improves connectivity controls: Local/LAN ping measurement can be explicitly enabled/disabled in Settings, disabled workers gray out their interval/sample fields, Cloud REST/MQTT measurement settings live in a dedicated block, and History → Pings can hide/show jitter with one button while rendering jitter as a dashed line.
