@@ -58,6 +58,10 @@ Broadcast zwykle nie przechodzi przez router. Sterowanie unicast może działać
 | `app_token` | opcjonalna ochrona bezpośredniego Web UI/API |
 | `log_level` | `error`, `warn`, `info`, `debug`, `trace` |
 
+### Home Assistant API
+
+Dodatek korzysta automatycznie z wewnętrznego proxy Home Assistant Core (`http://supervisor/core/api/`) i tokenu `SUPERVISOR_TOKEN` przekazywanego przez Supervisor. Nie konfiguruj ręcznie URL ani Long-Lived Access Token dla połączenia kontrolera z Home Assistant. Token Supervisor jest używany tylko w pamięci procesu i nie jest zapisywany w SQLite.
+
 ### Dostęp, dane i bezpieczeństwo
 
 Usługa słucha na TCP `8787`; ingress Home Assistant przekazuje Web UI na ten port. Jeżeli `8787` jest osiągalny z niezaufanej sieci, ustaw `app_token` albo zablokuj port firewallem. Baza jest zapisywana w `/data/gree-controller.db`; konfiguracja używa `backup: cold`, więc dane są objęte backupem dodatku.
@@ -118,6 +122,10 @@ Broadcast normally does not cross routers. Unicast control may work through rout
 | `discovery_timeout_ms` | UDP discovery timeout |
 | `app_token` | optional protection for direct Web UI/API access |
 | `log_level` | `error`, `warn`, `info`, `debug`, `trace` |
+
+### Home Assistant API
+
+The add-on automatically uses the internal Home Assistant Core proxy (`http://supervisor/core/api/`) and the runtime `SUPERVISOR_TOKEN` provided by Supervisor. Do not configure a Home Assistant URL or Long-Lived Access Token for the controller-to-Home-Assistant connection. The Supervisor token is used only at runtime and is not stored in SQLite.
 
 ### Access, data and security
 
