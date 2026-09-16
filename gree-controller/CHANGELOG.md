@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.10
+
+- Makes the standalone Night mode and Home Assistant / Sensors forms use the full available page width, matching the other application sections on desktop and responsive layouts.
+
+## 0.14.9
+
+- Replaces the font-dependent Unicode power symbol in Manual Control and thermostat quick power controls with an embedded SVG icon for consistent Android/Chrome rendering.
+- Home Assistant room-sensor stale/error event messages now include the affected `entity_id` and zone name.
+- Event rendering enriches older `ha.sensor_*` rows with the sensor alias/entity and zone when that context is available in saved metadata.
+
 ## 0.14.8
 
 - Removes the remaining non-device `502 Bad Gateway` mappings from Home Assistant connection/entity diagnostics and notification tests.
