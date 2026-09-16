@@ -22,7 +22,7 @@ configuration:
     description: Timeout wykrywania UDP w milisekundach.
   app_token:
     name: Token aplikacji
-    description: Opcjonalna ochrona bezpośredniego dostępu do Web UI/API poza ingressem Home Assistanta.
+    description: Token wymagany do bezpośredniego dostępu do dashboardu/API na porcie 8787. Przy aktywnym SUPERVISOR_TOKEN pusty token blokuje direct access; publiczne pozostają wyłącznie wygenerowane linki Custom Chart.
   log_level:
     name: Poziom logowania
     description: Szczegółowość logów kontrolera.

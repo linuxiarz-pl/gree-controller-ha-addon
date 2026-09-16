@@ -2,6 +2,10 @@
 
 ## 0.14.14
 
+- Changes History → Custom Charts links to open a standalone chart-only page instead of the full dashboard.
+- Persists chart shares behind random bearer URLs whose token is stored only as a hash; shared URLs do not expose metric/device selectors.
+- In Supervisor mode, requires `app_token` for direct dashboard/API/WebSocket access on port `8787`, while trusted HA ingress remains automatic.
+- Keeps only generated Custom Chart data public to the network; the add-on watchdog may call `/api/health` anonymously only from the Supervisor peer.
 - Makes the Home Assistant entity picker in `Reusable data -> Shared Flow input` explicit with a separate search box and selected `entity_id` field.
 - Filters the live Home Assistant entity catalog by friendly name, `entity_id`, current state, unit and device class while typing.
 - Keeps automatic Supervisor authentication, failed-test manual fallback and standalone Home Assistant behavior unchanged.

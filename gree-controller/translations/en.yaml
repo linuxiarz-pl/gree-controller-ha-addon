@@ -22,7 +22,7 @@ configuration:
     description: UDP discovery timeout in milliseconds.
   app_token:
     name: Application token
-    description: Optional token protecting direct Web UI/API access outside Home Assistant ingress.
+    description: Token required for direct dashboard/API access on port 8787. With SUPERVISOR_TOKEN active, an empty token disables direct access; only generated Custom Chart share links remain public.
   log_level:
     name: Log level
     description: Controller log verbosity.
