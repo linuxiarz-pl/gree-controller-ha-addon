@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.14
+
+- Makes the Home Assistant entity picker in `Reusable data -> Shared Flow input` explicit with a separate search box and selected `entity_id` field.
+- Filters the live Home Assistant entity catalog by friendly name, `entity_id`, current state, unit and device class while typing.
+- Keeps automatic Supervisor authentication, failed-test manual fallback and standalone Home Assistant behavior unchanged.
+
 ## 0.14.13
 
 - Shows Home Assistant Supervisor authentication as automatic in the add-on and hides manual URL/token/TLS fields by default.
