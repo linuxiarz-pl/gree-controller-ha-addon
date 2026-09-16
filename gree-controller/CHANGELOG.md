@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.11
+
+- Replaces font-dependent Unicode glyphs used as Web UI icons with a shared inline SVG icon set.
+- Covers navigation, theme/refresh controls, dialogs, menus, Flow editor/statuses, chart zoom/fullscreen controls, thermostat/device +/- controls, custom-select checks/chevrons and event-category icons.
+- Leaves semantic text symbols such as `°C`, `±`, comparison operators, mathematical multiplication and Flow expression notation as text.
+- Keeps the 0.14.10 full-width Night mode and Home Assistant / Sensors layout fix.
+
 ## 0.14.10
 
 - Makes the standalone Night mode and Home Assistant / Sensors forms use the full available page width, matching the other application sections on desktop and responsive layouts.
