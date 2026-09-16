@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.14.13
+
+- Shows Home Assistant Supervisor authentication as automatic in the add-on and hides manual URL/token/TLS fields by default.
+- Unlocks a persisted manual Home Assistant URL/token fallback only after an automatic HA test fails; standalone installations keep their existing manual behavior.
+- Extends `Test HA` to verify the state registry and show a live sample entity/state in the success toast.
+- Adds a searchable live Home Assistant entity picker to `Reusable data -> Shared Flow input`, with source-type-aware fields and numeric filtering for numeric HA inputs.
+- Adds an authenticated compact Home Assistant entity-catalog endpoint for UI suggestions.
+
 ## 0.14.12
 
 - Home Assistant add-on now uses the Supervisor-managed Home Assistant Core API connection automatically.
