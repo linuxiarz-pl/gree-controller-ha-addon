@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.14.8
+
+- Removes the remaining non-device `502 Bad Gateway` mappings from Home Assistant connection/entity diagnostics and notification tests.
+- Returns `400 Bad Request` for missing/invalid integration configuration and `424 Failed Dependency` when a configured external service cannot be reached or rejects the request.
+- Reclassifies background Home Assistant energy-read failures as external-dependency errors.
+- Keeps `502 Bad Gateway` only for actual Local/LAN GREE device transport failures.
+- Aligns API/OpenAPI error documentation with the runtime status mapping.
+
+## 0.14.7
+
+- Treats an unconfigured Home Assistant integration as an optional unavailable source when listing HA energy sensors instead of emitting a 502 error while opening split/multisplit installation settings.
+- Maps configured-but-failing Home Assistant energy discovery to the external-dependency response path rather than a device communication 502.
+- Fixes short custom-select menus near the bottom of dialogs opening far above their trigger by positioning from the menu's rendered height.
+
+## 0.14.6
+
+- Fixes custom select duplication when a select is moved in the DOM, including repeated History → Energy refreshes.
+- Hides the Energy history controls and Refresh action when no energy source is configured, leaving a single empty-state message.
+- Hardens global custom-select cleanup so dynamically removed controls do not leave stale wrappers or popup menus.
+
+## 0.14.5
+
+- Fixed the outdoor-temperature modal chart returning from fullscreen with fullscreen-sized layout remnants.
+- Added quick links from the outdoor-temperature modal to 7-day, 30-day, yearly and full History views.
+
+- Replaces native single-choice dropdown UI across the Web UI with one consistent custom select matching the energy chart picker, including language/theme controls and dynamically generated Flow/history forms.
+- Loads only the active language pack at startup and fetches other language packs when selected.
+- Makes the dashboard outdoor temperature clickable and opens a modal with its last 24 hours of history.
+
 ## 0.14.4
 
 - Removes the obsolete Home Assistant connection-test/default entity; HA connection testing uses only the configured URL and token.
