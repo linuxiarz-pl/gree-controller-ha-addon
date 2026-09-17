@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0
+
+- Adds full vertical and horizontal louver positions to manual unit control and thermostat cards, with compact dropdowns that preserve the existing view layout.
+- Extends legacy automations, Visual Flow and the bundled Home Assistant climate entities with granular louver positions; legacy boolean swing API payloads remain accepted.
+- Direct add-on access no longer shows `Invalid access token` on initial page load; that validation message appears only after a token is submitted.
+- Home Assistant climate cards localize direct-control names, fan modes, thermostat presets and all vertical/horizontal louver positions while keeping stable technical mode IDs for services and automations.
+
 ## 0.14.24
 
 - Public Custom Charts fetch chart metadata before language assets, so a chart loads only its selected language pack; missing chart IDs fall back to English.

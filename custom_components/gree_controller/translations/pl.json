@@ -18,5 +18,91 @@
     "abort": {
       "already_configured": "GREE Controller jest już skonfigurowany"
     }
+  },
+  "entity": {
+    "climate": {
+      "direct_control": {
+        "name": "Sterowanie bezpośrednie",
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "Automatyczny",
+              "low": "Niski",
+              "medium_low": "Średnio-niski",
+              "medium": "Średni",
+              "medium_high": "Średnio-wysoki",
+              "high": "Wysoki"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "off": "Wyłączony",
+              "on": "Pełny zakres (Auto)",
+              "fixed_upper": "Stała: Góra",
+              "fixed_upper_middle": "Stała: Środek-góra",
+              "fixed_middle": "Stała: Środek",
+              "fixed_lower_middle": "Stała: Środek-dół",
+              "fixed_lower": "Stała: Dół",
+              "swing_upper": "Ruch: Góra",
+              "swing_upper_middle": "Ruch: Środek-góra",
+              "swing_middle": "Ruch: Środek",
+              "swing_lower_middle": "Ruch: Środek-dół",
+              "swing_lower": "Ruch: Dół"
+            }
+          },
+          "swing_horizontal_mode": {
+            "state": {
+              "off": "Wyłączony",
+              "on": "Pełny zakres (Auto)",
+              "fixed_left": "Stała: Lewo",
+              "fixed_left_middle": "Stała: Lewo-środek",
+              "fixed_middle": "Stała: Środek",
+              "fixed_right_middle": "Stała: Środek-prawo",
+              "fixed_right": "Stała: Prawo"
+            }
+          }
+        }
+      },
+      "zone_thermostat": {
+        "name": "Termostat",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Harmonogram (Auto)",
+              "comfort": "Komfort",
+              "sleep": "Sen",
+              "away": "Poza domem"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "off": "Wyłączony",
+              "on": "Pełny zakres (Auto)",
+              "fixed_upper": "Stała: Góra",
+              "fixed_upper_middle": "Stała: Środek-góra",
+              "fixed_middle": "Stała: Środek",
+              "fixed_lower_middle": "Stała: Środek-dół",
+              "fixed_lower": "Stała: Dół",
+              "swing_upper": "Ruch: Góra",
+              "swing_upper_middle": "Ruch: Środek-góra",
+              "swing_middle": "Ruch: Środek",
+              "swing_lower_middle": "Ruch: Środek-dół",
+              "swing_lower": "Ruch: Dół"
+            }
+          },
+          "swing_horizontal_mode": {
+            "state": {
+              "off": "Wyłączony",
+              "on": "Pełny zakres (Auto)",
+              "fixed_left": "Stała: Lewo",
+              "fixed_left_middle": "Stała: Lewo-środek",
+              "fixed_middle": "Stała: Środek",
+              "fixed_right_middle": "Stała: Środek-prawo",
+              "fixed_right": "Stała: Prawo"
+            }
+          }
+        }
+      }
+    }
   }
 }
