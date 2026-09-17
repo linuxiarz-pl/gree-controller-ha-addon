@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.2
+
+- Adds a dedicated Visual Flow action for changing exactly one GREE unit function without modifying unrelated settings.
+- Legacy device automations now expose fan speed plus Quiet, Turbo, Panel Light, Air, X-Fan, Health and Sleep as optional single-field controls.
+
 ## 0.15.1
 
 - Web UI now treats temporary WebSocket loss as a reconnecting state, escalates to a connection error only after 15 seconds, and returns cleanly to connected after recovery while preserving the existing HTTP fallback.
