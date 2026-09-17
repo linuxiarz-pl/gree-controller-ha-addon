@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.1
+
+- Web UI now treats temporary WebSocket loss as a reconnecting state, escalates to a connection error only after 15 seconds, and returns cleanly to connected after recovery while preserving the existing HTTP fallback.
+
 ## 0.15.0
 
 - Adds full vertical and horizontal louver positions to manual unit control and thermostat cards, with compact dropdowns that preserve the existing view layout.
