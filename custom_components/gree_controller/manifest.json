@@ -1,7 +1,7 @@
 {
   "domain": "gree_controller",
   "name": "GREE Controller",
-  "version": "0.14.21",
+  "version": "0.14.22",
   "config_flow": true,
   "integration_type": "hub",
   "iot_class": "local_polling",

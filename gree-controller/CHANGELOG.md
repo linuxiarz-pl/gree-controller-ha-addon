@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.22
+
+- Code cleanup and small UX changes.
+
 ## 0.14.21
 
 - Code cleanup and small UX changes.
