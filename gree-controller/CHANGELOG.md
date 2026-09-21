@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.13
+
+- Flow cards now show an explicit execution type: Schedule, Automation, Schedule + Automation, Draft, or None, based on the compiled Flow output.
+- Removes whole-card navigation to the Flow editor, so clicking statistics, compile counts, descriptions, and other non-action areas no longer opens the editor accidentally.
+- Adds a dedicated compact Editor button next to Simulator and gives both actions the same visual treatment.
+
 ## 0.15.12
 
 - Flow cards now allow editing the description directly from the Flow list without opening the visual editor.
