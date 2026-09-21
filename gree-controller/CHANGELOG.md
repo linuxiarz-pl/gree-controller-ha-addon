@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.15.16
+
+- Makes Dashboard → Global power emergency STOP context-aware instead of permanently prominent whenever any zone is enabled.
+- Keeps the yellow STOP prominent while any unit is powered or automatic thermostat control is currently active.
+- Shows a subdued STOP while schedules, automations, Flows or explicit thermostat control are armed but idle, so the safety gate can still be engaged before the next start.
+- Hides STOP only when every unit is off and no automatic control is armed; an active emergency STOP always remains visible as the green return-to-normal action.
+- Refreshes the STOP state immediately on device, schedule, automation, Flow and control-plan realtime updates.
+
 ## 0.15.15
 
 - Adds a persistent emergency STOP to Dashboard → Global power. Activating it stores a restart-resistant safety gate, clears queued automatic compressor actions, pauses schedules/thermostat automation and makes a one-time attempt to power off enabled units; startup does not replay the OFF command.
