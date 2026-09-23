@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.18
+
+- Persists the evaluated Flow trigger trace whenever a Flow-generated automation executes or reaches a failed execution attempt, so the trigger context reflects the values from that exact moment instead of current live readings.
+- Expands Control plan → Recently triggered automations with per-block Flow details: matched state, configured condition, observed value, timing/rolling-stat/rate-limit state and logic gates.
+- Keeps the newest Flow trigger details expanded by default while older recent entries remain available in compact expandable sections.
+
 ## 0.15.17
 
 - Hides Dashboard → Global power Emergency STOP whenever all units are off and no automatic control is currently requesting work; an active STOP always keeps the green return-to-normal action visible.
