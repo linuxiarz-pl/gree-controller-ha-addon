@@ -4,7 +4,6 @@
 
 - Fixes Visual Flow `zone_thermostat` OFF semantics: `power=false` now powers the assigned unit off without setting the persistent Zone `enabled` flag to false.
 - Keeps the Zone available for subsequent Flow/schedule evaluation after an OFF action while preserving the existing explicit physical OFF command and ownership checks.
-- Preserves backward-compatible `power=true` recovery of Zones left disabled by older Flow executions.
 
 ## 0.15.18
 
