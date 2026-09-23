@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.15.20
+
+- Adds a new Visual Flow **Heating curve** block to the Sensors / values palette.
+- Provides a graphical X/Y curve editor with outdoor, device, zone, or numeric Home Assistant temperature as the input source.
+- Linearly interpolates target values between configured points and clamps values outside the X range to the nearest endpoint.
+- Allows the curve output to drive zone/group thermostat setpoints, GREE target temperature, or a configurable Home Assistant service-data field.
+- Shows the calculated dynamic value in Flow simulation/dry-run and adds validation/tests for curve points, native 8–30 °C targets, and wider Home Assistant outputs.
+- Adds a smoke check that keeps Flow block metadata and the user-visible block palette in sync.
+
 ## 0.15.19
 
 - Fixes Visual Flow `zone_thermostat` OFF semantics: `power=false` now powers the assigned unit off without setting the persistent Zone `enabled` flag to false.
