@@ -2,13 +2,13 @@
 
 ## 0.16.0
 
-- Improves heating stability when Visual Flow automations use Home Assistant room-temperature sensors; the updated Igor, Jan, and Sypialnia Flow definitions use HA room readings directly for ON/OFF thresholds rather than relying only on zone temperature.
+- Improves heating stability when Visual Flow automations use Home Assistant room-temperature sensors.
+Flow definitions use HA room readings directly for ON/OFF thresholds rather than relying only on zone temperature.
 - Shortens temperature-reached shutdown stabilization in the updated heating flows from 30 minutes to 30 seconds to reduce overshoot; keeps start stabilization and separate ON/OFF thresholds.
 - Preserves `automation.flow` ownership across thermostat control cycles so the internal controller does not apply conflicting adjustments.
 - Prevents the global outdoor-temperature assist from boosting targets for zones currently controlled by Flow; standalone thermostat control retains its existing behavior.
 - Makes heating OFF commands set `power=false` with `heat` mode explicitly to avoid retaining an unintended dry/fan mode.
 - Removes humidity-driven/Turbo activation paths from the updated heating flows and adds guarded Turbo shutdown and missing-sensor safeguards.
-- Synchronizes core, Home Assistant add-on, and custom integration versions to 0.16.0.
 
 ## 0.15.20
 
