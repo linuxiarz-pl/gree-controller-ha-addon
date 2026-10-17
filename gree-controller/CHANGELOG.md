@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.1
+
+- Adds hysteretic early-heating coasting: lower the GREE target before reaching room comfort temperature without switching the indoor unit OFF.
+- Supports `heat_anticipation_c` and `standby_offset_c` settings in Visual Flow thermostat actions, including import/export and zone editing.
+- Shows Flow heating/coasting/standby distinctly from real direct-manual device takeover.
+- Preserves existing compressor protection and backward compatibility with existing Flow definitions.
+
 ## 0.16.0
 
 - Improves heating stability when Visual Flow automations use Home Assistant room-temperature sensors.
