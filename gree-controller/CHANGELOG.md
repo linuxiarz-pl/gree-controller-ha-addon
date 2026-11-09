@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.6
+
+- Adds `fan_boost_after_minutes` to Flow → Simple day/night heating. Continuous unmet demand raises fan speed by +1 after one interval and +2 after two intervals, capped at High.
+- Fan rescue also works during Night mode; while active it overrides the night fan cap and temporarily releases Quiet/native Sleep so the requested airflow can take effect.
+- Adds a separate notification switch for `Automatic heating paused` room-sensor guard alerts, independent from ordinary stale-sensor notifications.
+- Updates Polish/English Flow help, API documentation and regression tests.
+
 ## 0.16.5
 
 - Shows an accessible "Where does this temperature come from?" explanation on each zone and dashboard thermostat: weighted GREE/room formula, rounded result, source fallback and sensor status.
