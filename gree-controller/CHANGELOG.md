@@ -6,6 +6,8 @@
 - Fan rescue also works during Night mode; while active it overrides the night fan cap and temporarily releases Quiet/native Sleep so the requested airflow can take effect.
 - Adds a separate notification switch for `Automatic heating paused` room-sensor guard alerts, independent from ordinary stale-sensor notifications.
 - Updates Polish/English Flow help, API documentation and regression tests.
+- Adds a temporary per-device communication pause for intentionally mains-disconnected GREE units; polling, connectivity probes and controller commands skip the unit until the selected deadline or manual resume.
+- Keeps Flow PUT/POST persistence off the thermostat/device communication critical path and disables the Save button while a request is pending, preventing offline-unit timeouts and duplicate revision-conflict saves.
 
 ## 0.16.5
 
