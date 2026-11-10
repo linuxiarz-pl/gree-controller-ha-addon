@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.16.7
+
+- Adds an adaptive Flow → Simple day/night heating controller for zones controlled by a room sensor (`external` Home Assistant/Zigbee sensor or `combined`). Zones controlled by the GREE unit's own whole-degree sensor — configured or as a fallback — keep the 0.16.6 logic and fan rescue unchanged (verbatim code path with the original regression tests). The adaptive controller targets smooth room temperature with GREE units (high, warm internal sensor) and lagging room sensors:
+  - one whole-degree GREE setpoint per zone instead of fixed 19/20/21/23 bands that flipped on every 0.1 °C;
+  - the hold setpoint is learned per room and per day/night (raised at most once per approach when the room stalls ≥0.25 °C below target, lowered after an overshoot from hold or when hold-1 °C keeps target for 30 min);
+  - `boost_after_minutes` is now the wait before each +1 °C step; a boost is no longer dropped as soon as the room rises by 0.1 °C (the old 21↔23 saw), and a second consecutive step waits twice as long unless the room is cooling;
+  - early braking from the room trend projected 15 minutes ahead; hard overshoot stop at target +0.2 °C;
+  - day OFF timer tolerates a 0.1 °C sensor wobble;
+  - fan rescue starts only once the setpoint is already at its maximum and the room is still ≥0.3 °C below target; Auto counts as Medium-low so the first rescue step is Medium.
+- Simulated over 60 randomized rooms (default 10 min boost): ~35 % fewer GREE setpoint changes, ~40 % less time outside ±0.2 °C, overshoot not higher than 0.16.6, target reached in more cold rooms.
+- Switching between controllers (e.g. room sensor lost → GREE fallback) restarts the controller timers. Learned hold levels are reset when the Flow block settings change.
+- Configuration fields and defaults are unchanged (boost 10 min, fan rescue 30 min); existing Flows keep working without re-import. With slow Zigbee room sensors 15–20 min boost works better.
+
 ## 0.16.6
 
 - Adds `fan_boost_after_minutes` to Flow → Simple day/night heating. Continuous unmet demand raises fan speed by +1 after one interval and +2 after two intervals, capped at High.
