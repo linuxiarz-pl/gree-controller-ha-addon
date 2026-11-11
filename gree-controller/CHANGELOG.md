@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.8
+
+- Fixes false persistent manual/pilot ownership when a GREE unit reports an automatic controller command only after the short settling window has expired.
+- Retains the latest automatic intent per device for power, HVAC mode, target temperature and fan speed, covering thermostat control, schedules, device automations and Visual Flow actions including Smart Fan/simple-heating fan rescue.
+- Keeps only the newest intent after the settling window; older command/baseline snapshots stop suppressing changes, so a real pilot value that differs from current automation is still detected as manual takeover.
+- Extends ownership diagnostics and adds regression cases for delayed target/fan application, sequential fan boosts and a genuinely different remote fan value.
+
 ## 0.16.7
 
 - Adds an adaptive Flow → Simple day/night heating controller for zones controlled by a room sensor (`external` Home Assistant/Zigbee sensor or `combined`). Zones controlled by the GREE unit's own whole-degree sensor — configured or as a fallback — keep the 0.16.6 logic and fan rescue unchanged (verbatim code path with the original regression tests). The adaptive controller targets smooth room temperature with GREE units (high, warm internal sensor) and lagging room sensors:
