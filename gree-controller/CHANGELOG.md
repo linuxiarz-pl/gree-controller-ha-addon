@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.16.9
+
+- Prevents false permanent manual takeover from fan-speed-only GREE drift while automatic Smart Fan or Simple Heating owns the zone.
+- Keeps power, HVAC mode and target-temperature changes authoritative for real pilot/manual takeover.
+- Logs ignored automatic fan normalization as `device.automation_fan_drift_ignored` and wakes zone control to reconcile airflow.
+- Prevents false persistent manual/pilot ownership when an OFF GREE unit rewrites dormant HVAC mode, target temperature or fan memory without user interaction.
+- Automatic OFF commands may therefore be followed by normal firmware state normalization without blocking schedules or Visual Flow actions.
+- Keeps real manual detection intact: a remote OFF is still detected by the power transition, and a remote ON evaluates power plus active mode/target/fan changes normally.
+- Adds regression cases for fan-only drift, OFF-state dormant drift, OFF-transition normalization and real remote power-on climate changes.
+
 ## 0.16.8
 
 - Fixes false persistent manual/pilot ownership when a GREE unit reports an automatic controller command only after the short settling window has expired.
@@ -16,9 +26,6 @@
   - early braking from the room trend projected 15 minutes ahead; hard overshoot stop at target +0.2 °C;
   - day OFF timer tolerates a 0.1 °C sensor wobble;
   - fan rescue starts only once the setpoint is already at its maximum and the room is still ≥0.3 °C below target; Auto counts as Medium-low so the first rescue step is Medium.
-- Simulated over 60 randomized rooms (default 10 min boost): ~35 % fewer GREE setpoint changes, ~40 % less time outside ±0.2 °C, overshoot not higher than 0.16.6, target reached in more cold rooms.
-- Switching between controllers (e.g. room sensor lost → GREE fallback) restarts the controller timers. Learned hold levels are reset when the Flow block settings change.
-- Configuration fields and defaults are unchanged (boost 10 min, fan rescue 30 min); existing Flows keep working without re-import. With slow Zigbee room sensors 15–20 min boost works better.
 
 ## 0.16.6
 
