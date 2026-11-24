@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.10
+
+- Adds per-zone automation priority, three-read inferred pilot confirmation, timed hand-back and a 30-second ownership watchdog.
+- Holds the last physical heating decision during short HA interruptions, without starting or boosting units; retains existing safety guard and compressor protection for longer interruptions. Recovers automatically on valid HA observations.
+- Prevents missing HA data from triggering ordinary inverted Flow conditions; explicit availability checks remain supported.
+- Preserves explicit manual, local/global OFF and emergency stop priority.
+- Adds ownership/HA outage notifications and global power request diagnostics.
+
 ## 0.16.9
 
 - Prevents false permanent manual takeover from fan-speed-only GREE drift while automatic Smart Fan or Simple Heating owns the zone.
