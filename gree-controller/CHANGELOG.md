@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.0
+
+- Report-aware adaptive Simple day/night heating for HA/combined room sensors; no synthetic trend samples from repeated polling.
+- Deficit- and weather-aware initial recovery, independent setpoint and airflow steps, bounded recovery between sparse reports, predictive braking and verified hold learning.
+- Existing Flow timing settings and defaults retained. GREE-only classic heating, manual priority, HA freshness/outage safeguards and compressor protection retained.
+- Per-zone outdoor sensor precedence and global fallback, fan baseline restoration, day/night transition handling, migration and regression scenarios. Polish/English block help updated.
+
 ## 0.16.10
 
 - Adds per-zone automation priority, three-read inferred pilot confirmation, timed hand-back and a 30-second ownership watchdog.
