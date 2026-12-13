@@ -4,8 +4,6 @@
 
 - Fixes command beeps returning after GREE units are restarted or lose power. One failed command frame (e.g. while a unit is still booting) no longer permanently disables buzzer suppression for that unit until the controller restarts.
 - Buzzer suppression, Quiet and native Sleep fallbacks now require three consecutive rejections, are cleared after a successful rebind or when a unit comes back online, and are automatically re-probed after 30 minutes.
-- Fixes the add-on build: `serde` 1.0.229 was yanked from crates.io, dependency pinned to 1.0.230.
-- The add-on image now builds from the committed `Cargo.lock` instead of generating a new lockfile, so yanked crate versions can no longer break the build.
 
 ## 0.17.0
 
