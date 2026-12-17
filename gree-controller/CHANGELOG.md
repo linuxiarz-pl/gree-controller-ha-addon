@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.17.2
+
+- Raises the GREE setpoint and fan more promptly when adaptive Simple day/night heating falls behind.
+- Preserves confirmed recovery across ordinary room sensor reporting gaps and includes sensor and actuator state in target timeout events.
+
 ## 0.17.1
 
 - Fixes command beeps returning after GREE units are restarted or lose power. One failed command frame (e.g. while a unit is still booting) no longer permanently disables buzzer suppression for that unit until the controller restarts.
