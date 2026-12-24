@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.18.0
+
+- Simple day/night heating keeps a confirmed boost during sensor silence (30 minutes, then a taper) instead of dropping it after about 15 minutes. The sensor stale limit still stops automatic heating.
+- A low learned hold level no longer limits heating while the room is at least 0.2 °C below target.
+- Target timeout alerts require an uninterrupted deficit of at least 0.4 °C and restart after a target change.
+- Quiet dropped by the unit is retried every 30 minutes rather than every adjustment interval.
+- Smooth temperature curves on every chart, including shared charts. Tooltips and stored data are unchanged.
+
 ## 0.17.2
 
 - Raises the GREE setpoint and fan more promptly when adaptive Simple day/night heating falls behind.
